@@ -236,6 +236,7 @@ docker compose up -d
 
 ## Autor
 
-- **Nombre:** `<COMPLETAR>`
+- **Autor 1:** `DIEGO ALEJANDRO QUICENO HERNANDEZ`
+- **Autor 2:** `SERGIO ANDRES NARANJO BENAVIDES`
 - **Curso:** Sistemas Operativos – Corte 3, proyecto final
-- **Universidad:** `<COMPLETAR>`
+- **Universidad:** `UNIVERSIDAD AUTONOMA DE MANIZALES`
